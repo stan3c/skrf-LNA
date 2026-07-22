@@ -1,0 +1,5 @@
+For private use:
+You may copy, distribute and modify the software for private use as long as you track changes/dates of in source files and keep modifications under GPL.
+You must acknowledge the original author and release the source code including the modifications as open source.
+Commercial use:
+Commercial use is not allowed. For commercial use please contact the author.
