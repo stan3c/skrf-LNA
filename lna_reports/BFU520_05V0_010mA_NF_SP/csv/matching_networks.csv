@@ -1,0 +1,5 @@
+f_GHz;port;solution;ideal;E24;NF_ideal_dB;NF_EQ_dB;S21_dB
+0.9;input;#1;shunt C 3.33 pF → series L 6.13 nH;shunt C 3.3 pF → series L 6.2 nH;1.083;1.224;
+0.9;input;#2;shunt L 9.39 nH → series C 11.6 pF;shunt L 9.1 nH → series C 12 pF;1.083;1.206;
+0.9;output;#1;shunt C 0.88 pF → series L 8.1 nH;shunt C 0.91 pF → series L 8.2 nH;;;18.97 / 18.87
+0.9;output;#2;shunt L 11.8 nH → series C 3.86 pF;shunt L 12 nH → series C 3.9 pF;;;18.97 / 18.81
